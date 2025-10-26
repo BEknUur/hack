@@ -64,7 +64,7 @@ export default function LoginPage() {
               </svg>
             </div>
           </Link>
-          <h1 className="text-3xl font-bold text-white mb-2">Welcome back</h1>
+          <h1 className="text-3xl font-bold text-white mb-2">Access ReasonScope</h1>
           <p className="text-zinc-400">Sign in to your account to continue</p>
         </div>
 
@@ -83,7 +83,7 @@ export default function LoginPage() {
               <Input
                 id="email"
                 type="email"
-                placeholder="Enter your email"
+                placeholder="Enter your email address"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="bg-zinc-800/50 border-zinc-700 text-white placeholder:text-zinc-500 focus:border-[#e78a53] focus:ring-[#e78a53]/20"

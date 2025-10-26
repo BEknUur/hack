@@ -5,34 +5,34 @@ import { Check, Sparkles } from "lucide-react"
 
 const pricingPlans = [
   {
-    name: "Speed & Efficiency",
-    description: "Build faster with intelligent code generation",
-    features: ["K2 Think AI model access", "Rapid code generation", "Community support", "48-hour MVP capability"],
+    name: "Interactive Demo",
+    description: "Experience the power of transparent AI reasoning",
+    features: ["Real-time reasoning visualization", "Interactive graph exploration", "Financial risk assessment demo", "Step-by-step decision analysis"],
     popular: false,
   },
   {
-    name: "Zero-Error Guarantee",
-    description: "Write perfect code every single time",
+    name: "Full Platform Access",
+    description: "Complete debugging and audit capabilities",
     features: [
-      "Unlimited code generation",
-      "Zero-error guarantee",
-      "Code architecture analysis",
-      "Context-aware development",
-      "Clean code standards",
-      "Advanced debugging tools",
+      "Unlimited reasoning chain analysis",
+      "Complete audit trail export",
+      "Custom scenario testing",
+      "Advanced visualization tools",
+      "Decision tree mapping",
+      "Compliance reporting",
     ],
     popular: true,
   },
   {
-    name: "Enterprise Grade",
-    description: "Scale with confidence and security",
+    name: "Enterprise Integration",
+    description: "Deploy and scale with confidence",
     features: [
-      "Production-ready code",
-      "Team collaboration tools",
-      "Custom K2 Think tuning",
-      "Dedicated mentor support",
-      "Custom datasets integration",
-      "24/7 priority assistance",
+      "K2 Think API integration",
+      "Custom model fine-tuning",
+      "Team collaboration features",
+      "Advanced security compliance",
+      "Dedicated technical support",
+      "Custom dataset integration",
     ],
     popular: false,
   },
@@ -58,15 +58,15 @@ export function PricingSection() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm mb-6"
           >
             <Sparkles className="w-4 h-4 text-[#e78a53]" />
-            <span className="text-sm font-medium text-white/80">Solutions</span>
+            <span className="text-sm font-medium text-white/80">Demo & Support</span>
           </motion.div>
 
           <h2 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent mb-4">
-            Choose Solution
+            Demo & Support
           </h2>
 
           <p className="text-lg text-white/60 max-w-2xl mx-auto mb-8">
-            Start coding with AI that never makes mistakes. Join our MVP today and experience the future of development.
+            Our 48-hour MVP will be a functional web dashboard. A user can input a query for a pre-defined use case (e.g., financial risk assessment).
           </p>
         </motion.div>
 
@@ -118,7 +118,7 @@ export function PricingSection() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-16"
         >
-          <p className="text-white/60 mb-4">Need datasets or mentorship for K2 Think integration?</p>
+          <p className="text-white/60 mb-4">We require a reliable API endpoint for K2-Think-Inference and brief technical mentorship on its best practices.</p>
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}

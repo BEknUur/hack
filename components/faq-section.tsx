@@ -13,29 +13,29 @@ export function FAQSection() {
 
   const faqs = [
     {
-      question: "Zero Errors, Every Time",
+      question: "Unique Architecture",
       answer:
-        "We guarantee AI that doesn't make mistakes. Our K2 Think platform understands code architecture and maintains context throughout your development. No more debugging AI-generated bugs. Clean, production-ready code is guaranteed.",
+        "K2 Think is the only model that makes this possible. We leverage its unique Planner+Solver architecture, which natively exposes its entire step-by-step causal reasoning chain.",
     },
     {
-      question: "Clean Code Standards",
+      question: "Built for Transparency",
       answer:
-        "We ensure code that follows best practices automatically. K2 Think analyzes your entire codebase structure before generating code, ensuring consistency, clean architecture patterns, and security from day one. Quality you can trust.",
+        "Unlike other models, K2 was built for transparency -- providing a verifiable 'thought' process, not just a final answer. This capability is the foundation ReasonScope is built upon.",
     },
     {
-      question: "Context Never Forgotten",
+      question: "Step-by-Step Reasoning",
       answer:
-        "We deliver AI that remembers. Unlike other tools that forget context, K2 Think maintains consistency throughout your entire project. Every architectural decision is remembered and respected in future code generation.",
+        "K2 Think provides structured, step-by-step reasoning chains that can be visualized and analyzed. Each logical step is documented and connected, allowing for complete auditability.",
     },
     {
-      question: "48-Hour MVP Ready",
+      question: "Causal Chain Analysis",
       answer:
-        "We commit to rapid development without sacrificing quality. Our cross-platform solution with LiteStar, PostgreSQL, Redis, and modern frameworks delivers production-grade MVPs in 48 hours. Speed meets excellence.",
+        "The Planner+Solver architecture breaks down complex problems into manageable steps, showing the causal relationships between each decision point in the AI's reasoning process.",
     },
     {
-      question: "Always Improving",
+      question: "Verifiable AI Decisions",
       answer:
-        "We maintain continuous evolution. K2 Think uses the latest datasets and prioritizes current best practices over outdated patterns. Our platform grows with the industry, ensuring you always have cutting-edge AI assistance.",
+        "Every AI decision made by K2 Think comes with a complete audit trail. Users can trace back through the reasoning chain to understand exactly how and why each conclusion was reached.",
     },
   ]
 
@@ -55,7 +55,7 @@ export function FAQSection() {
         >
           <div className="border-primary/40 text-primary inline-flex items-center gap-2 rounded-full border px-3 py-1 uppercase">
             <span>✶</span>
-            <span className="text-sm">Our Promise</span>
+            <span className="text-sm">Why K2 Think</span>
           </div>
         </motion.div>
 
@@ -66,9 +66,9 @@ export function FAQSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
           viewport={{ once: true }}
         >
-          What We{" "}
+          Technical{" "}
           <span className="bg-gradient-to-b from-foreground via-rose-200 to-primary bg-clip-text text-transparent">
-            Guarantee
+            Foundation
           </span>
         </motion.h2>
 

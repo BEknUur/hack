@@ -80,7 +80,7 @@ export default function SignupPage() {
             </div>
           </Link>
           <h1 className="text-3xl font-bold text-white mb-2">Create account</h1>
-          <p className="text-zinc-400">Join thousands of developers building with v0</p>
+          <p className="text-zinc-400">Join the future of transparent AI development</p>
         </div>
 
         {/* Signup Form */}
@@ -186,8 +186,8 @@ export default function SignupPage() {
           <div className="mt-6 text-center">
             <p className="text-zinc-400">
               Already have an account?{" "}
-              <Link href="/login" className="text-[#e78a53] hover:text-[#e78a53]/80 font-medium">
-                Sign in
+              <Link href="/" className="text-[#e78a53] hover:text-[#e78a53]/80 font-medium">
+                Go to Home
               </Link>
             </p>
           </div>

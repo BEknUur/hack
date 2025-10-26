@@ -56,13 +56,13 @@ export default function Features() {
             geist.className,
           )}
         >
-          Why Choose Our Platform
+          The Black Box Problem
         </h2>
         <FollowerPointerCard
           title={
             <div className="flex items-center gap-2">
               <span>✨</span>
-              <span>Interactive Features</span>
+              <span>Visual Reasoning Analysis</span>
             </div>
           }
         >
@@ -85,10 +85,10 @@ export default function Features() {
                 style={{ transition: "all 0s ease-in-out" }}
               >
                 <div className="flex flex-col gap-4">
-                  <h3 className="text-2xl leading-none font-semibold tracking-tight">Code Architecture Intelligence</h3>
+                  <h3 className="text-2xl leading-none font-semibold tracking-tight">AI Decision Transparency</h3>
                   <div className="text-md text-muted-foreground flex flex-col gap-2 text-sm">
                     <p className="max-w-[460px]">
-                      Our AI understands your entire codebase structure, maintaining consistency and clean architecture patterns across all generated code.
+                      A 2025 McKinsey report indicates that 83% of organizations have faced unexplainable AI errors, with 20% halting production rollouts due to unpredictable model behavior.
                     </p>
                   </div>
                 </div>
@@ -273,10 +273,10 @@ export default function Features() {
                 style={{ transition: "all 0s ease-in-out" }}
               >
                 <div className="flex flex-col gap-4">
-                  <h3 className="text-2xl leading-none font-semibold tracking-tight">Zero-Error Code Generation</h3>
+                  <h3 className="text-2xl leading-none font-semibold tracking-tight">Target Users</h3>
                   <div className="text-md text-muted-foreground flex flex-col gap-2 text-sm">
                     <p className="max-w-[460px]">
-                      Powered by K2 Think, our platform generates clean, production-ready code without vulnerabilities or bugs. No more debugging AI mistakes.
+                      Professionals on the front lines of this crisis: AI/ML Developers & Data Scientists who struggle to debug the logical flaws in their models. Business Leaders & Auditors in regulated fields like finance and healthcare.
                     </p>
                   </div>
                 </div>
@@ -329,10 +329,10 @@ export default function Features() {
                 style={{ transition: "all 0s ease-in-out" }}
               >
                 <div className="flex flex-col gap-4">
-                  <h3 className="text-2xl leading-none font-semibold tracking-tight">Context-Aware Development</h3>
+                  <h3 className="text-2xl leading-none font-semibold tracking-tight">Pain Points</h3>
                   <div className="text-md text-muted-foreground flex flex-col gap-2 text-sm">
                     <p className="max-w-[460px]">
-                      Unlike traditional AI tools, our platform remembers context and maintains code quality standards throughout your entire development session.
+                      Development cycles are stalled, promising AI projects are abandoned, and companies face massive compliance risks and financial penalties. Without a way to make AI reasoning transparent and verifiable, the most valuable applications of AI remain locked away.
                     </p>
                   </div>
                 </div>
@@ -425,10 +425,10 @@ export default function Features() {
                 style={{ transition: "all 0s ease-in-out" }}
               >
                 <div className="flex flex-col gap-4">
-                  <h3 className="text-2xl leading-none font-semibold tracking-tight">Cross-Platform Excellence</h3>
+                  <h3 className="text-2xl leading-none font-semibold tracking-tight">The Solution</h3>
                   <div className="text-md text-muted-foreground flex flex-col gap-2 text-sm">
                     <p className="max-w-[460px]">
-                      Built with LiteStar, PostgreSQL, Redis, and modern tech stack. Deploy anywhere with confidence and scalability.
+                      ReasonScope is the key to unlocking them -- providing a direct view into the AI's logical process and turning opaque systems into auditable, trustworthy assets.
                     </p>
                   </div>
                 </div>

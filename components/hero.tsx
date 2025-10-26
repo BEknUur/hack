@@ -139,14 +139,14 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.2 }}
           >
-            Prebuilt UI
+            Interactive Visual
             <img
               src="/rose.webp"
               alt="Logo"
               draggable={false}
               className="mx-4 mb-2 inline-block h-12 w-12 md:h-16 md:w-16"
             />
-            blocks to ship beautiful MVPs fast.
+            Debugger for AI Reasoning Transparency.
           </motion.h1>
         </div>
         <motion.div
@@ -156,8 +156,8 @@ export default function Hero() {
           transition={{ duration: 0.75, delay: 0.3 }}
         >
           <p className="text-muted-foreground text-xl">
-            Copy-paste beautiful, responsive components without worrying about styling or animations. Build faster,
-            launch sooner.
+            A visual, intuitive debugger that makes AI logic transparent. Turn black box AI systems into auditable,
+            trustworthy assets.
           </p>
         </motion.div>
         <motion.div
@@ -166,14 +166,14 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, delay: 0.4 }}
         >
-          <Link prefetch={false} href="/docs/introduction">
+          <a href="https://docs.google.com/document/d/1XWGMjpdadvhex9gb8mTva7VI-qZouBO2fTsFZZDBsYk/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
             <Button className="bg-gradient-to-b from-rose-500 to-rose-700 text-sm text-white shadow-[0px_2px_0px_0px_rgba(255,255,255,0.3)_inset]">
               Get started
             </Button>
-          </Link>
+          </a>
           <Link prefetch={false} href="/about">
             <Button variant={"secondary"}>
-              About <MoveRight className="ml-2 h-4 w-4" />
+              Technical Details <MoveRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
         </motion.div>

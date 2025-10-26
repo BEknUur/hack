@@ -2,49 +2,49 @@ import { Marquee } from "@/components/magicui/marquee"
 
 const testimonials = [
   {
-    name: "Zero Errors",
-    username: "Core Feature",
-    body: "AI that doesn't make mistakes. No more debugging AI-generated bugs. Clean code architecture understanding built-in.",
+    name: "User Flow",
+    username: "Input Process",
+    body: "The user provides a specific scenario or query (e.g., a JSON object for a loan application, a text description of a medical case).",
+  },
+  {
+    name: "Analysis Engine",
+    username: "K2 Think Integration",
+    body: "ReasonScope sends the query to K2 Think, which processes the problem and returns its final answer along with its structured, step-by-step reasoning chain.",
+  },
+  {
+    name: "Visualization",
+    username: "Interactive Graph",
+    body: "The frontend instantly renders this chain as a dynamic, interactive graph. Nodes represent logical steps, and connections represent the flow of reasoning.",
   },
   {
     name: "Tech Stack",
-    username: "Infrastructure",
-    body: "LiteStar + PostgreSQL (pgvector) + Redis + RabbitMQ + DuckDB + ExpoRouter + shadcn/ui + Docker + Caddy + K2 Think",
+    username: "Modern Architecture",
+    body: "Backend: FastAPI server managing requests to a K2 Think Inference endpoint. Frontend: React UI utilizing a powerful graph visualization library.",
   },
   {
-    name: "Context Aware",
-    username: "Intelligence",
-    body: "Never forgets context. Maintains consistency throughout your project. Remembers every architectural decision.",
+    name: "Primary Function",
+    username: "Audit & Diagnostics",
+    body: "ReasonScope's primary function is to serve as an essential audit and diagnostics tool, making complex AI decisions completely transparent and verifiable.",
   },
   {
-    name: "Clean Code",
-    username: "Quality Standard",
-    body: "Production-ready code from the first generation. Follows best practices and architectural patterns automatically.",
+    name: "Target Industries",
+    username: "High-Stakes Fields",
+    body: "Designed specifically for finance, healthcare, and engineering where AI decision transparency is critical for compliance and trust.",
   },
   {
-    name: "48-Hour MVP",
-    username: "Speed",
-    body: "Build complete MVPs in 48 hours with zero errors. Cross-platform support. Save time from traditional programming and debugging.",
+    name: "Value Proposition",
+    username: "Trust & Auditability",
+    body: "Turning opaque AI systems into auditable, trustworthy assets. The key to unlocking the most valuable applications of AI.",
   },
   {
-    name: "K2 Think Model",
-    username: "Latest AI",
-    body: "One of the latest platforms. Better tuning with better datasets. Prioritizes current best practices over old data.",
+    name: "Real-time Demo",
+    username: "Interactive Experience",
+    body: "Our 48-hour MVP will demonstrate the core value through real-time rendering of complete reasoning graphs for financial risk assessment scenarios.",
   },
   {
-    name: "We Need",
-    username: "Join Us",
-    body: "Looking for datasets and mentors who can help with K2 Think integration. Help us build the future of AI coding.",
-  },
-  {
-    name: "Cross-Platform",
-    username: "Universal",
-    body: "Works everywhere. Desktop, mobile, web. One solution for all your development needs. Replace ChatGPT for coding.",
-  },
-  {
-    name: "Must Have Tool",
-    username: "Essential",
-    body: "Not just an idea, it's a necessity. Top solution without mistakes, errors, or problems. The future of development is here.",
+    name: "Flight Recorder",
+    username: "Black Box Solution",
+    body: "ReasonScope serves as a 'black box flight recorder' for AI decisions - visualizing the entire reasoning process of the K2 Think model.",
   },
 ]
 
@@ -92,11 +92,11 @@ export function TestimonialsSection() {
             </button>
           </div>
           <h2 className="from-foreground/60 via-foreground to-foreground/60 dark:from-muted-foreground/55 dark:via-foreground dark:to-muted-foreground/55 mt-5 bg-gradient-to-r bg-clip-text text-center text-4xl font-semibold tracking-tighter text-transparent md:text-[54px] md:leading-[60px] __className_bb4e88 relative z-10">
-            What We Offer
+            Core Offering
           </h2>
 
           <p className="mt-5 relative z-10 text-center text-lg text-zinc-500">
-            AI-powered development that eliminates errors and accelerates your workflow
+            A visual, intuitive debugger that makes AI logic transparent
           </p>
         </div>
 
@@ -126,7 +126,7 @@ export function TestimonialsSection() {
           </div>
         </div>
 
-       
+
       </div>
     </section>
   )
